@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Apprendre le Coréen</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <!-- ==================== ÉCRAN ACCUEIL ==================== -->
+  <div id="screen-home" class="screen active">
+    <header>
+      <div class="header-title">
+        <span class="flag">🇰🇷</span>
+        <h1>한국어 배우기</h1>
+      </div>
+      <div class="stats-row">
+        <div class="stat-chip">⭐ <span id="home-xp">0</span> XP</div>
+        <div class="stat-chip">🔥 <span id="home-streak">0</span> jour(s)</div>
+      </div>
+    </header>
+
+    <div class="unit-card">
+      <div class="unit-card-top">
+        <span id="unit-emoji" class="unit-emoji">🔤</span>
+        <div>
+          <div id="unit-title" class="unit-title">Chargement…</div>
+          <div id="unit-subtitle" class="unit-subtitle"></div>
+        </div>
+      </div>
+      <div class="progress-track">
+        <div id="unit-bar" class="progress-fill" style="width:0%"></div>
+      </div>
+      <div class="progress-label">
+        <span>Maîtrise</span>
+        <span id="unit-pct">0%</span>
+      </div>
+    </div>
+
+    <button id="btn-practice" class="btn-primary">Pratiquer maintenant</button>
+
+    <div class="home-footer">
+      <span id="units-info" class="units-info"></span>
+      <button id="btn-progress" class="btn-link">Voir la progression →</button>
+    </div>
+  </div>
+
+  <!-- ==================== ÉCRAN EXERCICE ==================== -->
+  <div id="screen-exercise" class="screen">
+    <div class="ex-header">
+      <button id="btn-exit-ex" class="btn-icon" title="Quitter">✕</button>
+      <div class="ex-progress-track">
+        <div id="ex-progress-bar" class="ex-progress-fill" style="width:0%"></div>
+      </div>
+      <span id="ex-counter" class="ex-counter">1 / 10</span>
+    </div>
+
+    <div id="question-card" class="question-card">
+      <div id="question-label" class="question-label"></div>
+      <div id="question-prompt" class="prompt-lg"></div>
+      <div id="question-hint" class="question-hint"></div>
+    </div>
+
+    <div id="feedback-box" class="feedback-box hidden"></div>
+
+    <div id="options-wrap" class="options-wrap"></div>
+  </div>
+
+  <!-- ==================== ÉCRAN RÉSULTATS ==================== -->
+  <div id="screen-results" class="screen">
+    <div class="results-wrap">
+      <div id="results-message" class="results-message">잘했어요!</div>
+      <div class="score-circle">
+        <div id="results-pct" class="score-pct">--</div>
+        <div class="score-label">Résultat</div>
+      </div>
+      <div id="results-detail" class="results-detail"></div>
+      <div id="results-xp" class="results-xp"></div>
+      <div class="results-actions">
+        <button id="btn-again" class="btn-primary">Pratiquer encore</button>
+        <button id="btn-home-from-results" class="btn-secondary">Accueil</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ÉCRAN PROGRESSION ==================== -->
+  <div id="screen-progress" class="screen">
+    <div class="prog-header">
+      <button id="btn-back-prog" class="btn-icon-text">← Retour</button>
+      <h2>Ma progression</h2>
+    </div>
+    <div id="prog-list" class="prog-list"></div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
